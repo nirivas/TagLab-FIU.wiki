@@ -1,0 +1,1 @@
+Made from the lab's TagLab manual (version 1.0 · November 2026). Don't edit the wiki here: changes are made in the manual and pasted again. Screenshots: TagLab's sample projects (CC BY-NC-SA 4.0; Stuart Sandin Lab, Scripps Institution of Oceanography; DEM sample courtesy of the Moorea Island Digital Ecosystem Avatar project).
