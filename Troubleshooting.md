@@ -15,7 +15,9 @@
 | RITM or 4 clicks is slow, or runs out of memory | Zoom in: the tools work on the visible area |
 | The outline of RITM keeps jumping | <kbd>Esc</kbd>, zoom closer, start with a point well inside the colony |
 | A tool does nothing when you click | Hold SHIFT: tools act only on SHIFT + click. A plain drag pans |
-| *Georeferencing is not available* | The map is not a GeoTIFF with coordinates: shapefile and GeoTIFF exports are not possible ([section 6.4](Checking-and-exporting#64-exports)) |
+| *This map is not georeferenced* | The map is not a GeoTIFF with coordinates: georeference it with **Project ▸ Georeference Map...** ([section 6.5](Checking-and-exporting#65-working-with-arcgis-pro)), from a file georeferenced in ArcGIS Pro or from typed coordinates |
+| The GeoPackage *can't be replaced: it is open in another program* | ArcGIS Pro or QGIS has it open: remove its layers from the map, or export to another file name |
+| The ArcGIS toolbox says TagLab's Python was not found | Install TagLab on that computer (`install_windows.bat`), or choose `venv\Scripts\python.exe` of the TagLab folder in the tool's *TagLab Python* parameter (Advanced) |
 | *DEM not found* | Add the DEM to the map in the Maps Editor (Depth Image) |
 | Areas are clearly wrong | Check the pixel size of the map (Maps Editor, Ruler) |
 | *rows of the comparison tables ... were repaired* when opening | Look at the dark-red rows (filter *To check*), fix them, save |
