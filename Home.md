@@ -40,3 +40,4 @@ This guide explains how the lab uses TagLab to outline and classify colonies on 
 | Version | Date | Changes |
 |---|---|---|
 | 1.0 | November 2026 | First version, for the FIU lab version of TagLab (based on 2026.4.1, with the lab changes up to November 2026). |
+| 1.1 | November 2026 | Working with ArcGIS Pro ([section 6.5](Checking-and-exporting#65-working-with-arcgis-pro)): georeferencing maps in TagLab, the GeoPackage export and the ArcGIS Pro toolbox. |
