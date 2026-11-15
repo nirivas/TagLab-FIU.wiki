@@ -113,6 +113,7 @@ The keys of a new installation. They can be changed on each computer ([section 1
   - Export Annotations As Data Table
   - Export Regions As Labeled Image (PNG)
   - Export Regions As Shapefile
+  - Export Regions As GeoPackage (ArcGIS)...
   - Export Regions As DXF
   - Export Regions As SVG
   - Export Regions As A GeoTiff
@@ -127,7 +128,7 @@ The keys of a new installation. They can be changed on each computer ([section 1
 
 - Add New Map... <kbd>Ctrl</kbd>+<kbd>L</kbd>
 - Maps Editor... <kbd>Ctrl</kbd>+<kbd>M</kbd>
-- Georeferencing Tool
+- Georeference Map...
 - Set Working Area
 - Alignment Tool
 - Labels Dictionary Editor...
