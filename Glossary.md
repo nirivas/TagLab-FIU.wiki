@@ -16,9 +16,19 @@
 
 **Acquisition date**<br>The survey date of a map (YYYY-MM-DD). The year-to-year exports use it to compute the time between two maps.
 
-**Georeference**<br>The position of the map in real-world coordinates, stored in a GeoTIFF. Needed by the shapefile and GeoTIFF exports; when both maps of a pair have one, it is also used to line them up.
+**Georeference**<br>The position of the map in real-world coordinates: in its GeoTIFF, or set in TagLab with **Project ▸ Georeference Map...** (stored in the project). Needed by the shapefile, GeoPackage and GeoTIFF exports; when both maps of a pair have one, it is also used to line them up.
 
 **GeoTIFF**<br>A TIFF image with a georeference. Orthomosaics and DEMs exported by photogrammetry software are usually GeoTIFFs.
+
+**Coordinate system (CRS)**<br>The system the coordinates are expressed in, usually named by an EPSG code. A *projected* system in metres, such as WGS 84 / UTM zone 20N (EPSG 32620), is the one to use for maps: areas and distances in ArcGIS are then in m². Latitude / longitude (WGS 84, EPSG 4326) is what a GPS gives, but it is not in metres.
+
+**Control point**<br>A point of the map whose real-world coordinates are known (a surveyed plot corner, a tag, a GPS point), used to georeference the map in ArcGIS Pro or in TagLab (*From coordinates*).
+
+**Co-registered maps**<br>Maps on the same pixel grid: the same spot of the reef is at the same pixel (up to a recorded shift). A map aligned with the Alignment Tool is co-registered with its reference, and a georeference given to one of them applies to the others.
+
+**GeoPackage (`.gpkg`)**<br>A single-file GIS database that ArcGIS Pro and QGIS open directly. TagLab's GeoPackage export holds the regions and points of each map and the year-to-year tables.
+
+**VRT (view)**<br>A small GDAL file (`.vrt`) that points to an image and adds a georeference to it. The GeoPackage export writes one for the orthomosaic and the DEM of each map, so ArcGIS shows them in place without copying the images.
 
 **Working area**<br>A rectangle of the map set with **Project ▸ Set Working Area**. Exports, DEM plot metrics, Label Points from Regions and the training dataset can be limited to it. Not the same as the *work area* of RITM or SAM.
 
@@ -217,3 +227,5 @@
 **`download_models.bat`**<br>Downloads missing or incomplete AI models; `--check` only lists them.
 
 **Shortcut editor**<br>**File ▸ Keyboard and Mouse Shortcuts...**: changes any key, or puts an action on a mouse button.
+
+**ArcGIS toolbox (`arcgis\TagLab.pyt`)**<br>A toolbox for ArcGIS Pro with two tools: *Import TagLab Project* and *Georeference TagLab Maps* ([section 6.5](Checking-and-exporting#65-working-with-arcgis-pro)).
