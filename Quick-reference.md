@@ -216,6 +216,14 @@ The view keys are in [section 4](#4-selection-region-operations-and-view-keys).
 - ☐ **Points ▸ Export Tiled Data for CoralNet**: tile size, codes
 - ☐ Upload to a **test** source first (website or Toolbox)
 
+#### Maps in ArcGIS Pro
+
+- ☐ Map not a GeoTIFF with coordinates: georeference it in Pro (Imagery > Georeference, **Save as New**)
+- ☐ **Project ▸ Georeference Map...**: the new raster, Read; or From coordinates (UTM, keep TagLab's pixel size)
+- ☐ Apply to the aligned maps too; save
+- ☐ Export in Pro with the toolbox `arcgis\TagLab.pyt` (Import TagLab Project), or in TagLab with **File ▸ Export ▸ Export Regions As GeoPackage (ArcGIS)...**
+- ☐ Remove the layers in Pro before exporting again
+
 ## 6. Year-to-year at a glance
 
 | Fate | Meaning |
@@ -254,6 +262,7 @@ Auto-match: same class, not Empty, overlap ≥ 60% of the smaller colony.
 |---|---|---|
 | Data table (CSV) | **File ▸ Export ▸ Export Annotations As Data Table** | Visible classes only; working area if set |
 | Shapefile | **File ▸ Export ▸ Export Regions As Shapefile** | Georeferenced map |
+| GeoPackage for ArcGIS Pro / QGIS (all maps, points, tables, ortho and DEM views) | **File ▸ Export ▸ Export Regions As GeoPackage (ArcGIS)...** | Georeferenced maps |
 | Label image | **File ▸ Export ▸ Export Regions As Labeled Image (PNG)** | — |
 | Label / ortho GeoTIFF | **File ▸ Export ▸ Export Regions As A GeoTiff**, **File ▸ Export ▸ Export Orthoimage As A GeoTiff** | Georeferenced map |
 | Size histogram | **File ▸ Export ▸ Export Histogram From Regions** | — |
