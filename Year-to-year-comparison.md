@@ -71,7 +71,7 @@ In this example most cells are yellow (median 2.7 mm): 2013 and 2014 are two sep
 
 ### Confirm
 
-**Confirm** writes the aligned map (files with the suffix `_coreg`, next to the originals) and **replaces the original map in the project**. The map keeps its name and id, so its colonies, comparison tables and exports stay the same. Its regions are moved with it; their surface areas and DEM metrics are cleared when the heights or the scale change (compute them again). If the aligned map reaches beyond the left or top edge of the reference, TagLab asks whether to **extend** the reference (it is padded with an exact shift) or **crop** the aligned map. Nothing is saved until you save the project.
+**Confirm** writes the aligned map (files with the suffix `_coreg`, next to the originals) and **replaces the original map in the project**. The map keeps its name and id, so its colonies, comparison tables and exports stay the same. Its regions are moved with it; their surface areas and DEM metrics are cleared when the heights or the scale change (compute them again). If the aligned map reaches beyond the left or top edge of the reference, TagLab asks whether to **extend** the reference (it is padded with an exact shift) or **crop** the aligned map. Nothing is saved until you save the project. TagLab also records that the two maps are on the same pixel grid, so a georeference given later to one of them applies to both ([section 6.5](Checking-and-exporting#65-working-with-arcgis-pro)).
 
 ## 8.3 Split screen
 
